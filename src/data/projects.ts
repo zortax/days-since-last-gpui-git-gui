@@ -5,9 +5,8 @@ export interface Project {
   description?: string;
 }
 
-// Add new projects here! Sorted newest-first.
-// The "days since" counter automatically uses the most recent entry.
-export const projects: Project[] = [
+// Add new projects here! Order doesn't matter — they're sorted by date automatically.
+const unsorted: Project[] = [
   {
     name: "TerminalFi's unnamed git GUI",
     date: "2026-04-17",
@@ -54,3 +53,7 @@ export const projects: Project[] = [
       "Technically a code editor, but it keeps adding git features so honestly who knows anymore",
   },
 ];
+
+export const projects = unsorted.sort(
+  (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime(),
+);
