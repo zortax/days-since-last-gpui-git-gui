@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.github
+.vscode
+.idea
+.DS_Store
+Dockerfile
+.dockerignore
+.env
+.env.*
+*.md
+*.tsbuildinfo
+.claude
