@@ -30,7 +30,7 @@ export const projects: Project[] = [
     name: "rgitui",
     url: "https://github.com/noahbclarkson/rgitui",
     date: "2026-03-05",
-    description: "TUI? GUI? Why not both",
+    description: "Don't let the name fool you, it's a GUI. We checked.",
   },
   {
     name: "Zed",
