@@ -34,6 +34,13 @@ export const projects: Project[] = [
       "A diff viewer that accidentally grew git features. Also does vibe engineering, apparently.",
   },
   {
+    name: "Arbor",
+    url: "https://github.com/penso/arbor",
+    date: "2026-03-04",
+    description:
+      "An agentic coding app that just happens to ship worktrees, diffs, and terminals. Totally not a git GUI.",
+  },
+  {
     name: "rgitui",
     url: "https://github.com/noahbclarkson/rgitui",
     date: "2026-03-05",
