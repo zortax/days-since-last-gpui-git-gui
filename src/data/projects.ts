@@ -10,13 +10,13 @@ export interface Project {
 export const projects: Project[] = [
   {
     name: "TerminalFi's unnamed git GUI",
-    date: "2026-04-16",
+    date: "2026-04-17",
     description:
       "No name, no repo, just vibes and a screenshot dropped in Discord",
   },
   {
     name: "paper clover's unnamed git client",
-    date: "2026-04-16",
+    date: "2026-04-17",
     description:
       "Insists it's not a git client. It's a git client.",
   },
@@ -25,6 +25,13 @@ export const projects: Project[] = [
     url: "https://github.com/Auto-Explore/GitComet",
     date: "2026-03-15",
     description: "The one that made it to Hacker News and started the trend",
+  },
+  {
+    name: "Hunk",
+    url: "https://github.com/smolcars/hunk",
+    date: "2026-02-24",
+    description:
+      "A diff viewer that accidentally grew git features. Also does vibe engineering, apparently.",
   },
   {
     name: "rgitui",
